@@ -55,6 +55,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 28 — Permainan Minesweeper di Terminal: cari semua bom tanpa meledak, 3 tingkat kesulitan, klik pertama selalu aman, statistik dan riwayat tersimpan (`day-28/minesweeper.py`).
 
+- Day 29 — Permainan 2048 di Terminal: geser dan gabungkan ubin bernilai sama sampai mencapai 2048, 3 ukuran papan, undo, statistik dan riwayat tersimpan (`day-29/game_2048.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -701,3 +703,35 @@ menang, win rate, dan waktu terbaik) serta riwayat 20 permainan
 terakhir disimpan di `minesweeper.json` pada folder tempat program
 dijalankan; berkas data itu milik pengguna, bukan bagian dari proyek.
 Detail lengkap ada di `day-28/README.md`.
+
+## Day 29 — Permainan 2048 di Terminal
+
+Proyek harian ke-29: permainan 2048 di terminal. Geser semua ubin
+ke satu arah; ubin bernilai sama yang bertabrakan bergabung menjadi
+satu ubin bernilai dua kali lipat. Tujuannya mencapai ubin 2048
+sebelum papan penuh dan tidak ada lagi langkah yang bisa dilakukan.
+
+```bash
+cd day-29
+python3 game_2048.py
+python3 game_2048.py main --ukuran 5
+python3 game_2048.py main --ukuran 3 --benih 7
+python3 game_2048.py demo
+python3 game_2048.py demo --ukuran 4 --benih 42
+python3 game_2048.py statistik
+python3 game_2048.py riwayat
+python3 game_2048.py --daftar
+python3 game_2048.py reset --ya
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): main baru,
+demo komputer bermain sendiri, statistik, riwayat, atau daftar
+ukuran papan dan tombol. Ada tiga ukuran papan: 3x3 (cepat), 4x4
+(klasik), dan 5x5 (lega). Di dalam permainan ketik `W`/`A`/`S`/`D`
+untuk geser ke atas/kiri/bawah/kanan, `U` untuk membatalkan satu
+langkah terakhir, `R` untuk mulai lagi, atau `Q` untuk keluar.
+Setelah menang boleh lanjut main untuk mengejar skor yang lebih
+besar. Skor terbaik, ubin tertinggi, dan riwayat 20 permainan
+terakhir disimpan di `game_2048.json` pada folder tempat program
+dijalankan; berkas data itu milik pengguna, bukan bagian dari proyek.
+Detail lengkap ada di `day-29/README.md`.
