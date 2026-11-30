@@ -57,6 +57,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 29 — Permainan 2048 di Terminal: geser dan gabungkan ubin bernilai sama sampai mencapai 2048, 3 ukuran papan, undo, statistik dan riwayat tersimpan (`day-29/game_2048.py`).
 
+- Day 30 — Permainan Tic-Tac-Toe di Terminal: main tic-tac-toe melawan komputer atau berdua, 3 tingkat kesulitan termasuk minimax yang tak terkalahkan, statistik dan riwayat tersimpan (`day-30/tictactoe.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -735,3 +737,37 @@ besar. Skor terbaik, ubin tertinggi, dan riwayat 20 permainan
 terakhir disimpan di `game_2048.json` pada folder tempat program
 dijalankan; berkas data itu milik pengguna, bukan bagian dari proyek.
 Detail lengkap ada di `day-29/README.md`.
+
+## Day 30 — Permainan Tic-Tac-Toe di Terminal
+
+Proyek harian ke-30: permainan tic-tac-toe di terminal. Papan 3x3,
+pemain bergiliran menaruh X atau O di kotak bernomor 1 sampai 9;
+yang pertama membuat tiga simbolnya segaris (baris, kolom, atau
+diagonal) menang. Bisa main melawan komputer atau berdua dengan
+teman di satu terminal.
+
+```bash
+cd day-30
+python3 tictactoe.py
+python3 tictactoe.py main --lawan manusia
+python3 tictactoe.py main --kesulitan sulit
+python3 tictactoe.py main --sebagai O --mulai komputer
+python3 tictactoe.py demo
+python3 tictactoe.py demo --kesulitan sulit --benih 42
+python3 tictactoe.py statistik
+python3 tictactoe.py riwayat
+python3 tictactoe.py --daftar
+python3 tictactoe.py reset --ya
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): main lawan
+komputer, main dua pemain, demo komputer melawan komputer, statistik,
+riwayat, atau daftar mode dan kesulitan. Ada tiga tingkat kesulitan
+komputer: mudah (acak), sedang (ambil kemenangan bila ada, gagalkan
+kemenangan lawan bila terancam, lalu tengah dan sudut), dan sulit
+(minimax, tidak bisa kalah — paling buruk seri). Di dalam permainan
+ketik nomor kotak 1-9, `R` untuk mulai lagi, atau `Q` untuk keluar.
+Statistik (main, menang, kalah, seri, dan win rate) serta riwayat 20
+permainan terakhir disimpan di `tictactoe.json` pada folder tempat
+program dijalankan; berkas data itu milik pengguna, bukan bagian dari
+proyek. Detail lengkap ada di `day-30/README.md`.
