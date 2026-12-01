@@ -59,6 +59,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 30 — Permainan Tic-Tac-Toe di Terminal: main tic-tac-toe melawan komputer atau berdua, 3 tingkat kesulitan termasuk minimax yang tak terkalahkan, statistik dan riwayat tersimpan (`day-30/tictactoe.py`).
 
+- Day 31 — Permainan Blackjack (21) di Terminal: main blackjack melawan bandar, hit/stand/double, asuransi saat bandar menunjukkan As, saran strategi dasar, dan modal chip yang tersimpan (`day-31/blackjack.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -771,3 +773,36 @@ Statistik (main, menang, kalah, seri, dan win rate) serta riwayat 20
 permainan terakhir disimpan di `tictactoe.json` pada folder tempat
 program dijalankan; berkas data itu milik pengguna, bukan bagian dari
 proyek. Detail lengkap ada di `day-30/README.md`.
+
+## Day 31 — Permainan Blackjack (21) di Terminal
+
+Proyek harian ke-31: permainan blackjack (kartu 21) di terminal.
+Lawan bandar: dapatkan total kartu sedekat mungkin dengan 21
+tanpa lewat, dan kalahkan total kartu bandar.
+
+```bash
+cd day-31
+python3 blackjack.py
+python3 blackjack.py main --taruhan 100 --dek 2
+python3 blackjack.py cepat --taruhan 200 --benih 42
+python3 blackjack.py demo --ronde 50 --taruhan 100 --benih 42
+python3 blackjack.py statistik
+python3 blackjack.py riwayat
+python3 blackjack.py --daftar
+python3 blackjack.py reset --ya
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): main
+melawan bandar, ronde cepat, demo komputer main sendiri, statistik,
+riwayat, atau daftar perintah dan aturan. Kartu angka bernilai
+sesuai angkanya, J/Q/K bernilai 10, dan As bernilai 11 atau 1.
+Blackjack (As + kartu 10 di dua kartu pertama) dibayar 3:2. Bandar
+wajib hit sampai 17 (termasuk soft 17). Di dalam ronde ketik `H`
+untuk hit, `S` untuk stand, `D` untuk double (gandakan taruhan,
+ambil tepat satu kartu), atau `Q` untuk keluar. Bila kartu terbuka
+bandar adalah As, pemain ditawari asuransi (setengah taruhan,
+dibayar 2:1 bila bandar blackjack). Pemain mulai dengan modal
+1.000 chip; saldo, statistik, dan riwayat 20 ronde terakhir
+disimpan di `blackjack.json` pada folder tempat program dijalankan;
+berkas data itu milik pengguna, bukan bagian dari proyek. Detail
+lengkap ada di `day-31/README.md`.
