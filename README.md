@@ -61,6 +61,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 31 — Permainan Blackjack (21) di Terminal: main blackjack melawan bandar, hit/stand/double, asuransi saat bandar menunjukkan As, saran strategi dasar, dan modal chip yang tersimpan (`day-31/blackjack.py`).
 
+- Day 32 — Pencatat Tanaman: catat tanaman hias beserta jadwal siram dan pupuknya, dapatkan pengingat tanaman yang perlu disiram atau dipupuk hari ini, lengkap dengan saran interval siram per jenis (`day-32/tanaman.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -806,3 +808,35 @@ dibayar 2:1 bila bandar blackjack). Pemain mulai dengan modal
 disimpan di `blackjack.json` pada folder tempat program dijalankan;
 berkas data itu milik pengguna, bukan bagian dari proyek. Detail
 lengkap ada di `day-31/README.md`.
+
+## Day 32 — Pencatat Tanaman
+
+Proyek harian ke-32: pencatat tanaman hias di terminal. Catat
+tanaman beserta jadwal perawatannya — kapan terakhir disiram dan
+dipupuk — lalu program mengingatkan tanaman mana yang sudah
+waktunya disiram atau dipupuk hari ini, termasuk yang sudah telat
+berapa hari.
+
+```bash
+cd day-32
+python3 tanaman.py
+python3 tanaman.py tambah "Monstera" --jenis "Monstera deliciosa" --lokasi "Ruang tamu" --siram 7 --pupuk 30
+python3 tanaman.py daftar
+python3 tanaman.py siram 1
+python3 tanaman.py pupuk 1
+python3 tanaman.py jadwal
+python3 tanaman.py ingat
+python3 tanaman.py detail 1
+python3 tanaman.py statistik
+python3 tanaman.py saran monstera
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah
+tanaman, daftar tanaman, catat siram/pupuk, jadwal perawatan,
+pengingat hari ini, detail tanaman, statistik, riwayat, atau saran
+interval siram. Tanaman bisa dipanggil dengan nomor id atau
+namanya. Status siram dihitung dari tanggal terakhir disiram
+ditambah interval siram: sehat, segera disiram, siram hari ini,
+atau telat disiram. Data disimpan di `tanaman.json` pada folder
+tempat program dijalankan; berkas data itu milik pengguna, bukan
+bagian dari proyek. Detail lengkap ada di `day-32/README.md`.
