@@ -840,3 +840,35 @@ ditambah interval siram: sehat, segera disiram, siram hari ini,
 atau telat disiram. Data disimpan di `tanaman.json` pada folder
 tempat program dijalankan; berkas data itu milik pengguna, bukan
 bagian dari proyek. Detail lengkap ada di `day-32/README.md`.
+
+## Day 33 — Pencatat Jadwal Minum Obat
+
+Proyek harian ke-33: pencatat jadwal minum obat di terminal. Catat
+obat beserta dosis dan jam minumnya — boleh lebih dari satu jam
+sehari — lalu program mengingatkan obat mana yang sudah waktunya
+diminum hari ini, mana yang sudah diminum, dan mana yang terlewat.
+Mendukung obat dengan durasi tertentu (misalnya antibiotik 7 hari)
+atau obat jangka panjang tanpa batas waktu, lengkap dengan riwayat
+dan statistik kepatuhan 7 hari terakhir.
+
+```bash
+cd day-33
+python3 obat.py
+python3 obat.py tambah "Amoxicillin" --dosis "500 mg" --jam 08:00,14:00,20:00 --durasi 7 --catatan "sesudah makan"
+python3 obat.py daftar
+python3 obat.py jadwal
+python3 obat.py minum 1 --jam 08:00
+python3 obat.py ingat
+python3 obat.py riwayat
+python3 obat.py statistik
+python3 obat.py selesai 2
+python3 obat.py hapus 2 --ya
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah
+obat, daftar obat, jadwal hari ini, pengingat, tandai sudah diminum,
+riwayat, statistik kepatuhan, nonaktifkan obat, atau hapus obat. Obat
+bisa dipanggil dengan nomor id atau namanya. Data disimpan di
+`obat.json` pada folder tempat program dijalankan; berkas data itu
+milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-33/README.md`.
