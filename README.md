@@ -63,6 +63,10 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 32 — Pencatat Tanaman: catat tanaman hias beserta jadwal siram dan pupuknya, dapatkan pengingat tanaman yang perlu disiram atau dipupuk hari ini, lengkap dengan saran interval siram per jenis (`day-32/tanaman.py`).
 
+- Day 33 — Pencatat Jadwal Minum Obat: catat obat beserta dosis dan jam minumnya, pengingat obat yang sudah waktunya diminum, riwayat dan statistik kepatuhan (`day-33/obat.py`).
+
+- Day 34 — Pencatat Resep Masakan: catat resep beserta bahan dan langkahnya, cari resep berdasarkan nama atau bahan, skala bahan sesuai porsi, dan buat daftar belanja gabungan (`day-34/resep.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -872,3 +876,35 @@ bisa dipanggil dengan nomor id atau namanya. Data disimpan di
 `obat.json` pada folder tempat program dijalankan; berkas data itu
 milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-33/README.md`.
+
+## Day 34 — Pencatat Resep Masakan
+
+Proyek harian ke-34: pencatat resep masakan di terminal. Catat
+resep beserta bahan dan langkahnya, cari resep berdasarkan nama
+atau bahan yang ada di dapur, ubah takaran bahan sesuai jumlah
+porsi, dan buat daftar belanja gabungan dari beberapa resep
+sekaligus.
+
+```bash
+cd day-34
+python3 resep.py
+python3 resep.py contoh
+python3 resep.py tambah "Nasi Goreng" --kategori "makan malam" --porsi 2 --waktu 20 --bahan "Nasi putih:400:gram,Bawang merah:5:siung,Telur:2:butir" --langkah "Tumis bawang sampai harum|Masukkan telur, orak-arik|Masukkan nasi, aduk rata"
+python3 resep.py daftar
+python3 resep.py detail 1
+python3 resep.py cari ayam
+python3 resep.py skala 1 --porsi 4
+python3 resep.py belanja 1 2
+python3 resep.py acak
+python3 resep.py statistik
+python3 resep.py favorit 1
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah
+resep, daftar resep, lihat detail, cari resep, skala bahan ke jumlah
+porsi lain, daftar belanja, resep acak, favorit, statistik, tambah
+resep contoh, atau hapus resep. Bahan ditulis dengan format
+`Nama:jumlah:satuan`; bahan `secukupnya` tidak ikut diskalakan.
+Data disimpan di `resep.json` pada folder tempat program dijalankan;
+berkas data itu milik pengguna, bukan bagian dari proyek. Detail
+lengkap ada di `day-34/README.md`.
