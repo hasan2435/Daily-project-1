@@ -67,6 +67,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 34 — Pencatat Resep Masakan: catat resep beserta bahan dan langkahnya, cari resep berdasarkan nama atau bahan, skala bahan sesuai porsi, dan buat daftar belanja gabungan (`day-34/resep.py`).
 
+- Day 35 — Pencatat Jadwal Olahraga: catat latihan dan sesi olahraga, pantau rekor pribadi (PR), streak, dan statistik volume latihan (`day-35/olahraga.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -908,3 +910,33 @@ resep contoh, atau hapus resep. Bahan ditulis dengan format
 Data disimpan di `resep.json` pada folder tempat program dijalankan;
 berkas data itu milik pengguna, bukan bagian dari proyek. Detail
 lengkap ada di `day-34/README.md`.
+
+## Day 35 — Pencatat Jadwal Olahraga
+
+Proyek harian ke-35: pencatat jadwal olahraga di terminal. Tambah
+latihan dengan kategori ototnya, catat tiap sesi dalam format set
+`repetisi x beban`, pantau rekor pribadi (PR) tiap latihan, dan
+lihat statistik — total volume, streak hari latihan, dan ringkasan
+7 hari terakhir.
+
+```bash
+cd day-35
+python3 olahraga.py
+python3 olahraga.py contoh
+python3 olahraga.py tambah "Bench Press" --kategori dada --target 3
+python3 olahraga.py catat 1 --set 10x20,8x25,6x30
+python3 olahraga.py daftar
+python3 olahraga.py sesi
+python3 olahraga.py pr
+python3 olahraga.py statistik
+python3 olahraga.py ingat
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah
+latihan, catat sesi, daftar latihan, daftar sesi, rekor pribadi,
+statistik, pengingat target mingguan, tambah latihan contoh, atau
+hapus latihan/sesi. Beban 0 berarti latihan tanpa beban (bodyweight
+atau kardio), misalnya `12x0` untuk 12 push up. Data disimpan di
+`olahraga.json` pada folder tempat program dijalankan; berkas data
+itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-35/README.md`.
