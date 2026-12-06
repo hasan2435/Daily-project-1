@@ -69,6 +69,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 35 — Pencatat Jadwal Olahraga: catat latihan dan sesi olahraga, pantau rekor pribadi (PR), streak, dan statistik volume latihan (`day-35/olahraga.py`).
 
+- Day 36 — Pencatat Langganan Bulanan: catat langganan berbayar, pantau total biaya bulanan dan tahunan, dan pengingat sebelum tagihan jatuh tempo (`day-36/langganan.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -940,3 +942,35 @@ atau kardio), misalnya `12x0` untuk 12 push up. Data disimpan di
 `olahraga.json` pada folder tempat program dijalankan; berkas data
 itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-35/README.md`.
+
+## Day 36 — Pencatat Langganan Bulanan
+
+Proyek harian ke-36: pencatat langganan berbayar di terminal. Catat
+semua langganan — streaming, musik, game, internet, dan lainnya —
+lalu pantau total biaya per bulan dan per tahun, tanggal tagih
+berikutnya, dan dapatkan pengingat sebelum tagihan jatuh tempo.
+
+```bash
+cd day-36
+python3 langganan.py
+python3 langganan.py contoh
+python3 langganan.py tambah "Netflix" --kategori streaming --biaya 54000 --siklus bulanan --tagih 2026-12-10
+python3 langganan.py daftar
+python3 langganan.py total
+python3 langganan.py ingat
+python3 langganan.py bayar 1
+python3 langganan.py statistik
+python3 langganan.py nonaktif 1
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah
+langganan, daftar langganan, total biaya, pengingat tagihan, catat
+pembayaran, statistik, nonaktifkan/aktifkan langganan, tambah
+langganan contoh, atau hapus langganan. Biaya langganan tahunan
+disetarakan ke bulanan dengan membaginya dengan 12, supaya total
+bulanan bisa dibandingkan secara adil. Saat pembayaran dicatat,
+tanggal tagih berikutnya maju otomatis 1 bulan (siklus bulanan)
+atau 12 bulan (siklus tahunan). Data disimpan di
+`langganan.json` pada folder tempat program dijalankan; berkas data
+itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-36/README.md`.
