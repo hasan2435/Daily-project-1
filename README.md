@@ -71,6 +71,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 36 — Pencatat Langganan Bulanan: catat langganan berbayar, pantau total biaya bulanan dan tahunan, dan pengingat sebelum tagihan jatuh tempo (`day-36/langganan.py`).
 
+- Day 37 — Tes Kecepatan Mengetik: uji kecepatan mengetik Bahasa Indonesia di terminal, hitung WPM dan akurasi, mode teks, kata acak, dan sprint 60 detik (`day-37/mengetik.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -974,3 +976,31 @@ atau 12 bulan (siklus tahunan). Data disimpan di
 `langganan.json` pada folder tempat program dijalankan; berkas data
 itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-36/README.md`.
+
+## Day 37 — Tes Kecepatan Mengetik
+
+Proyek harian ke-37: tes kecepatan mengetik Bahasa Indonesia di
+terminal. Ketik ulang teks yang ditampilkan secepat dan setepat
+mungkin; program menghitung kata per menit (WPM), akurasi, dan
+menampilkan kesalahan ketikmu, lalu menyimpan skor terbaik dan
+riwayat tes.
+
+```bash
+cd day-37
+python3 mengetik.py
+python3 mengetik.py main --kesulitan sedang
+python3 mengetik.py main --kesulitan sulit --benih 7
+python3 mengetik.py kata --jumlah 15
+python3 mengetik.py sprint --detik 60
+python3 mengetik.py statistik
+python3 mengetik.py riwayat
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tes teks,
+tes kata acak, sprint 60 detik, statistik, atau riwayat. Ada tiga
+tingkat kesulitan teks: mudah, sedang, dan sulit. WPM dihitung dari
+jumlah karakter benar dibagi 5 per menit; akurasi adalah persentase
+karakter yang diketik dengan benar. Skor terbaik, statistik, dan
+riwayat 20 tes terakhir disimpan di `mengetik.json` pada folder tempat
+program dijalankan; berkas data itu milik pengguna, bukan bagian dari
+proyek. Detail lengkap ada di `day-37/README.md`.
