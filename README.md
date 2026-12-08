@@ -73,6 +73,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 37 — Tes Kecepatan Mengetik: uji kecepatan mengetik Bahasa Indonesia di terminal, hitung WPM dan akurasi, mode teks, kata acak, dan sprint 60 detik (`day-37/mengetik.py`).
 
+- Day 38 — Latihan Berhitung Cepat: asah kemampuan berhitung tanpa kalkulator, soal tambah, kurang, kali, bagi, dan campuran, 3 tingkat kesulitan, mode latihan dan sprint 60 detik (`day-38/berhitung.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1004,3 +1006,30 @@ karakter yang diketik dengan benar. Skor terbaik, statistik, dan
 riwayat 20 tes terakhir disimpan di `mengetik.json` pada folder tempat
 program dijalankan; berkas data itu milik pengguna, bukan bagian dari
 proyek. Detail lengkap ada di `day-37/README.md`.
+
+## Day 38 — Latihan Berhitung Cepat
+
+Proyek harian ke-38: latihan berhitung cepat di terminal. Jawab soal
+tambah, kurang, kali, bagi, atau campuran secepat dan setepat
+mungkin; program menghitung jawaban benar, streak, dan waktu
+rata-rata per soal, lalu menyimpan skor terbaik dan riwayat sesi.
+
+```bash
+cd day-38
+python3 berhitung.py
+python3 berhitung.py latihan --operasi kali --kesulitan sedang
+python3 berhitung.py latihan --jumlah 20 --benih 7
+python3 berhitung.py sprint --detik 60
+python3 berhitung.py statistik
+python3 berhitung.py riwayat
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): latihan,
+sprint, statistik, riwayat, atau reset data. Ada tiga tingkat
+kesulitan: mudah (angka kecil), sedang (angka dua digit), dan sulit
+(angka besar). Pembagian selalu habis dibagi dan pengurangan tidak
+pernah menghasilkan bilangan negatif. Skor terbaik per operasi dan
+kesulitan, statistik, dan riwayat 50 sesi terakhir disimpan di
+`berhitung.json` pada folder tempat program dijalankan; berkas data
+itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-38/README.md`.
