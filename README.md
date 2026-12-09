@@ -75,6 +75,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 38 — Latihan Berhitung Cepat: asah kemampuan berhitung tanpa kalkulator, soal tambah, kurang, kali, bagi, dan campuran, 3 tingkat kesulitan, mode latihan dan sprint 60 detik (`day-38/berhitung.py`).
 
+- Day 39 — Pencatat Film & Serial: catat film dan serial yang ingin, sedang, atau sudah ditonton, beri rating dan ulasan, dan pantau statistik serta target tontonan bulanan (`day-39/film.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1033,3 +1035,31 @@ kesulitan, statistik, dan riwayat 50 sesi terakhir disimpan di
 `berhitung.json` pada folder tempat program dijalankan; berkas data
 itu milik pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-38/README.md`.
+
+## Day 39 — Pencatat Film & Serial
+
+Proyek harian ke-39: pencatat film dan serial di terminal. Catat
+film dan serial yang ingin ditonton, sedang ditonton, atau sudah
+ditonton; beri rating 1-10 dan ulasan singkat, cari berdasarkan
+judul atau genre, dan pantau statistik tontonan serta progres
+target tontonan bulanan.
+
+```bash
+cd day-39
+python3 film.py
+python3 film.py tambah --judul "Dune" --jenis film --genre fiksi-ilmiah --tahun 2021
+python3 film.py daftar --status sudah --urut rating
+python3 film.py cari drama
+python3 film.py tonton 1 --rating 9 --ulasan "Visualnya megah"
+python3 film.py rating 3 9.5
+python3 film.py statistik
+python3 film.py target 6
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): tambah,
+daftar, cari, tandai sudah ditonton, beri rating, ubah, hapus,
+statistik, atau atur target bulanan. Target default 4 judul per
+bulan. Rating memakai skala 0-10, dan data tersimpan di `film.json`
+pada folder tempat program dijalankan; berkas data itu milik
+pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-39/README.md`.
