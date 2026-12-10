@@ -77,6 +77,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 39 — Pencatat Film & Serial: catat film dan serial yang ingin, sedang, atau sudah ditonton, beri rating dan ulasan, dan pantau statistik serta target tontonan bulanan (`day-39/film.py`).
 
+- Day 40 — Permainan Mastermind: tebak kode warna rahasia dari petunjuk posisi dan warna, 3 tingkat kesulitan, skor terbaik tersimpan (`day-40/mastermind.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1063,3 +1065,30 @@ bulan. Rating memakai skala 0-10, dan data tersimpan di `film.json`
 pada folder tempat program dijalankan; berkas data itu milik
 pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-39/README.md`.
+
+## Day 40 — Permainan Mastermind
+
+Proyek harian ke-40: permainan Mastermind di terminal. Komputer
+menyusun kode rahasia dari warna-warna, dan tugasmu menebaknya
+sebelum jumlah tebakan habis. Setiap tebakan dibalas petunjuk:
+● berarti ada warna yang benar di posisi yang benar, ○ berarti
+ada warna yang benar tapi di posisi yang salah. Ada 3 tingkat
+kesulitan dan skor terbaik tiap kesulitan tersimpan.
+
+```bash
+cd day-40
+python3 mastermind.py
+python3 mastermind.py --kesulitan sulit
+python3 mastermind.py --kode MKBH
+python3 mastermind.py --daftar
+python3 mastermind.py --aturan
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka): main,
+lihat aturan, daftar warna, atau skor terbaik. Warna dipakai
+lewat huruf awalnya: M merah, K kuning, H hijau, B biru, P putih,
+O oranye, U ungu, C cokelat. Ketik `keluar` kapan saja untuk
+berhenti bermain. Skor terbaik tersimpan di `mastermind_skor.json`
+pada folder tempat program dijalankan; berkas data itu milik
+pengguna, bukan bagian dari proyek. Detail lengkap ada di
+`day-40/README.md`.
