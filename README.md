@@ -79,6 +79,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 40 — Permainan Mastermind: tebak kode warna rahasia dari petunjuk posisi dan warna, 3 tingkat kesulitan, skor terbaik tersimpan (`day-40/mastermind.py`).
 
+- Day 41 — Kalkulator Saham Sederhana: harga rata-rata pembelian, untung/rugi termasuk fee broker, target harga jual, lot dari modal, dan modal untuk sejumlah lot (`day-41/saham.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1092,3 +1094,31 @@ berhenti bermain. Skor terbaik tersimpan di `mastermind_skor.json`
 pada folder tempat program dijalankan; berkas data itu milik
 pengguna, bukan bagian dari proyek. Detail lengkap ada di
 `day-40/README.md`.
+
+## Day 41 — Kalkulator Saham Sederhana
+
+Proyek harian ke-41: kalkulator saham sederhana di terminal. Hitung
+harga rata-rata dari beberapa kali pembelian (average), untung atau
+rugi sebuah transaksi yang sudah termasuk fee broker, harga jual
+yang dibutuhkan untuk mencapai target untung persen, jumlah lot
+yang bisa dibeli dari modal yang tersedia, modal yang dibutuhkan
+untuk membeli sejumlah lot, dan fee broker untuk satu transaksi.
+
+```bash
+cd day-41
+python3 saham.py
+python3 saham.py rata 10@1000 5@1200 5@900
+python3 saham.py untung --beli 1000 --jual 1200 --lot 10
+python3 saham.py target 1000 10
+python3 saham.py lot 5000000 1000
+python3 saham.py modal 10 1000
+python3 saham.py fee 10000000
+python3 saham.py cepat --beli 1000 --jual 1200 --lot 10
+python3 saham.py --daftar
+```
+
+Jalankan tanpa argumen untuk mode interaktif. Aturan yang dipakai:
+1 lot = 100 lembar, fee beli default 0,15% dan fee jual default
+0,25% (sudah termasuk PPN fee 11%), bisa diubah lewat opsi
+`--fee-beli` dan `--fee-jual`. Program ini hanya alat hitung,
+bukan saran investasi. Detail lengkap ada di `day-41/README.md`.
