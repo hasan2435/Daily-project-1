@@ -81,6 +81,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 41 — Kalkulator Saham Sederhana: harga rata-rata pembelian, untung/rugi termasuk fee broker, target harga jual, lot dari modal, dan modal untuk sejumlah lot (`day-41/saham.py`).
 
+- Day 42 — Penerjemah Kode Morse: ubah teks ke kode Morse dan sebaliknya, daftar kode, dan latihan menebak huruf (`day-42/morse.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1122,3 +1124,24 @@ Jalankan tanpa argumen untuk mode interaktif. Aturan yang dipakai:
 0,25% (sudah termasuk PPN fee 11%), bisa diubah lewat opsi
 `--fee-beli` dan `--fee-jual`. Program ini hanya alat hitung,
 bukan saran investasi. Detail lengkap ada di `day-41/README.md`.
+
+## Day 42 — Penerjemah Kode Morse
+
+Proyek harian ke-42: penerjemah kode Morse di terminal. Ubah teks
+menjadi kode Morse, terjemahkan kode Morse kembali menjadi teks,
+lihat daftar kode huruf, angka, dan tanda baca, atau latihan
+menebak huruf dari kodenya.
+
+```bash
+cd day-42
+python3 morse.py
+python3 morse.py ke "Halo dunia"
+python3 morse.py dari "... --- ..."
+python3 morse.py daftar
+python3 morse.py latihan --jumlah 10
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Antar
+huruf dipisah satu spasi, antar kata dipisah ` / `. Mendukung huruf
+A-Z, angka 0-9, dan tanda baca umum. Detail lengkap ada di
+`day-42/README.md`.
