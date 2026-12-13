@@ -83,6 +83,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 42 — Penerjemah Kode Morse: ubah teks ke kode Morse dan sebaliknya, daftar kode, dan latihan menebak huruf (`day-42/morse.py`).
 
+- Day 43 — Kalkulator Cat Dinding: hitung kebutuhan cat dinding dan plafon, saran kaleng, dan perkiraan biaya (`day-43/cat.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1145,3 +1147,23 @@ Jalankan tanpa argumen untuk mode interaktif (menu angka). Antar
 huruf dipisah satu spasi, antar kata dipisah ` / `. Mendukung huruf
 A-Z, angka 0-9, dan tanda baca umum. Detail lengkap ada di
 `day-42/README.md`.
+
+## Day 43 — Kalkulator Cat Dinding
+
+Proyek harian ke-43: kalkulator kebutuhan cat di terminal. Hitung
+berapa liter cat untuk dinding ruangan (dikurangi pintu dan
+jendela) atau plafon, saran kombinasi kaleng 20/5/2,5/1 liter,
+dan perkiraan biayanya.
+
+```bash
+cd day-43
+python3 cat.py
+python3 cat.py hitung --panjang 4 --lebar 3 --tinggi 3
+python3 cat.py hitung --panjang 4 --lebar 3 --tinggi 3 --lapis 2 --pintu 1 --jendela 2 --plafon --harga 45000
+python3 cat.py plafon --panjang 4 --lebar 3 --lapis 2
+python3 cat.py kaleng 7.5
+```
+
+Jalankan tanpa argumen untuk mode interaktif. Daya sebar bawaan
+10 m2 per liter per lapis dengan cadangan 10%, keduanya bisa
+diubah lewat opsi. Detail lengkap ada di `day-43/README.md`.
