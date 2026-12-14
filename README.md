@@ -1167,3 +1167,22 @@ python3 cat.py kaleng 7.5
 Jalankan tanpa argumen untuk mode interaktif. Daya sebar bawaan
 10 m2 per liter per lapis dengan cadangan 10%, keduanya bisa
 diubah lewat opsi. Detail lengkap ada di `day-43/README.md`.
+
+## Day 44 — Kalkulator Konsumsi BBM
+
+Proyek harian ke-44: kalkulator konsumsi bahan bakar kendaraan di
+terminal. Hitung km per liter dan liter per 100 km, perkiraan
+liter dan biaya perjalanan termasuk patungan penumpang, jarak
+tempuh dari isi tangki, dan bandingkan dua kendaraan.
+
+```bash
+cd day-44
+python3 bbm.py
+python3 bbm.py konsumsi --jarak 320 --liter 25 --harga 10000
+python3 bbm.py perjalanan --jarak 150 --konsumsi 12.8 --harga 10000 --penumpang 3
+python3 bbm.py tangki --kapasitas 36 --konsumsi 12.8 --sisa 25 --harga 10000
+python3 bbm.py banding --jarak 500 --harga 10000 --a 12 --b 15
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka).
+Detail lengkap ada di `day-44/README.md`.
