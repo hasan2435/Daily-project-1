@@ -85,6 +85,10 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 43 — Kalkulator Cat Dinding: hitung kebutuhan cat dinding dan plafon, saran kaleng, dan perkiraan biaya (`day-43/cat.py`).
 
+- Day 44 — Kalkulator Konsumsi BBM: hitung km per liter, biaya perjalanan dan patungan penumpang, jarak tempuh tangki, dan banding dua kendaraan (`day-44/bbm.py`).
+
+- Day 45 — Kalkulator Ukuran Sepatu Internasional: ubah ukuran sepatu EU/US/UK dan panjang kaki untuk pria, wanita, dan anak (`day-45/sepatu.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1186,3 +1190,24 @@ python3 bbm.py banding --jarak 500 --harga 10000 --a 12 --b 15
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka).
 Detail lengkap ada di `day-44/README.md`.
+
+## Day 45 — Kalkulator Ukuran Sepatu Internasional
+
+Proyek harian ke-45: kalkulator ukuran sepatu di terminal. Ubah
+ukuran antara EU, US, UK, dan panjang kaki (cm/JP) untuk pria,
+wanita, dan anak, cari ukuran dari panjang kaki, atau lihat tabel
+ukurannya.
+
+```bash
+cd day-45
+python3 sepatu.py
+python3 sepatu.py ubah --dari eu --nilai 42 --jenis pria
+python3 sepatu.py ubah --dari us --nilai 8.5 --jenis wanita
+python3 sepatu.py kaki 26.5 --jenis pria
+python3 sepatu.py tabel --jenis anak
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Tabel
+yang dipakai adalah pendekatan umum, ukuran antar merek bisa
+berbeda sekitar setengah nomor. Detail lengkap ada di
+`day-45/README.md`.
