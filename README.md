@@ -88,6 +88,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 44 — Kalkulator Konsumsi BBM: hitung km per liter, biaya perjalanan dan patungan penumpang, jarak tempuh tangki, dan banding dua kendaraan (`day-44/bbm.py`).
 
 - Day 45 — Kalkulator Ukuran Sepatu Internasional: ubah ukuran sepatu EU/US/UK dan panjang kaki untuk pria, wanita, dan anak (`day-45/sepatu.py`).
+- Day 46 — Kalkulator Kebutuhan Air Minum Harian: hitung kebutuhan cairan harian dari berat badan, aktivitas, olahraga, dan iklim, lengkap dengan jadwal minum per gelas (`day-46/minum.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1211,3 +1212,23 @@ Jalankan tanpa argumen untuk mode interaktif (menu angka). Tabel
 yang dipakai adalah pendekatan umum, ukuran antar merek bisa
 berbeda sekitar setengah nomor. Detail lengkap ada di
 `day-45/README.md`.
+
+## Day 46 — Kalkulator Kebutuhan Air Minum Harian
+
+Proyek harian ke-46: kalkulator kebutuhan air minum di terminal.
+Hitung perkiraan kebutuhan cairan harian dari berat badan, tingkat
+aktivitas, durasi olahraga, dan iklim, lalu buat jadwal minum per
+gelas dari jam bangun sampai jam tidur.
+
+```bash
+cd day-46
+python3 minum.py
+python3 minum.py hitung --berat 70
+python3 minum.py hitung --berat 70 --aktivitas sedang --olahraga 60 --iklim panas --jadwal
+python3 minum.py jadwal --total 2800 --bangun 06:00 --tidur 22:00
+python3 minum.py tabel --aktivitas sedang
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Hasilnya
+perkiraan umum untuk orang dewasa sehat, bukan saran medis. Detail
+lengkap ada di `day-46/README.md`.
