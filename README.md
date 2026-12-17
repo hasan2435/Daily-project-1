@@ -89,6 +89,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 45 — Kalkulator Ukuran Sepatu Internasional: ubah ukuran sepatu EU/US/UK dan panjang kaki untuk pria, wanita, dan anak (`day-45/sepatu.py`).
 - Day 46 — Kalkulator Kebutuhan Air Minum Harian: hitung kebutuhan cairan harian dari berat badan, aktivitas, olahraga, dan iklim, lengkap dengan jadwal minum per gelas (`day-46/minum.py`).
+- Day 47 — Pencatat Mood & Jurnal Harian: catat mood dan energi harian skala 1-5 beserta catatan singkat, lihat daftar dan statistik 7/30 hari terakhir (`day-47/mood.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1232,3 +1233,22 @@ python3 minum.py tabel --aktivitas sedang
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Hasilnya
 perkiraan umum untuk orang dewasa sehat, bukan saran medis. Detail
 lengkap ada di `day-46/README.md`.
+
+## Day 47 — Pencatat Mood & Jurnal Harian
+
+Proyek harian ke-47: pencatat mood dan jurnal harian di terminal.
+Catat suasana hati (skala 1-5), tingkat energi (skala 1-5), dan
+catatan singkat setiap hari, lalu lihat daftar dan statistiknya
+untuk 7 atau 30 hari terakhir. Data tersimpan lokal di berkas
+`mood.json` di folder yang sama dengan program.
+
+```bash
+cd day-47
+python3 mood.py
+python3 mood.py tambah --mood 4 --energi 3 --catatan "Hari yang produktif"
+python3 mood.py daftar --hari 7
+python3 mood.py statistik --hari 30
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-47/README.md`.
