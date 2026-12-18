@@ -91,6 +91,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 46 — Kalkulator Kebutuhan Air Minum Harian: hitung kebutuhan cairan harian dari berat badan, aktivitas, olahraga, dan iklim, lengkap dengan jadwal minum per gelas (`day-46/minum.py`).
 - Day 47 — Pencatat Mood & Jurnal Harian: catat mood dan energi harian skala 1-5 beserta catatan singkat, lihat daftar dan statistik 7/30 hari terakhir (`day-47/mood.py`).
 
+- Day 48 — Konverter Warna HEX/RGB/HSL/HSV: ubah format warna, campur dua warna, buat gradasi dan palet harmoni, serta hitung rasio kontras WCAG (`day-48/warna.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1252,3 +1254,23 @@ python3 mood.py statistik --hari 30
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-47/README.md`.
+
+## Day 48 — Konverter Warna HEX / RGB / HSL / HSV
+
+Proyek harian ke-48: konverter warna di terminal. Ubah warna antara
+format HEX, RGB, HSL, dan HSV, campur dua warna, buat gradasi dan
+palet harmoni (komplementer, analog, triadik, monokromatik), serta
+hitung rasio kontras dua warna menurut pedoman WCAG.
+
+```bash
+cd day-48
+python3 warna.py
+python3 warna.py ubah "#1e90ff"
+python3 warna.py campur "#ff0000" "#0000ff" --rasio 0.5
+python3 warna.py gradasi "#000000" "#ffffff" --langkah 5
+python3 warna.py palet "#1e90ff" --jenis triadik
+python3 warna.py kontras "#ffffff" "#1e90ff"
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-48/README.md`.
