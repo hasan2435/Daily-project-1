@@ -92,6 +92,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 47 — Pencatat Mood & Jurnal Harian: catat mood dan energi harian skala 1-5 beserta catatan singkat, lihat daftar dan statistik 7/30 hari terakhir (`day-47/mood.py`).
 
 - Day 48 — Konverter Warna HEX/RGB/HSL/HSV: ubah format warna, campur dua warna, buat gradasi dan palet harmoni, serta hitung rasio kontras WCAG (`day-48/warna.py`).
+- Day 49 — Angka Terbilang & Romawi: ubah angka jadi kata Bahasa Indonesia untuk kwitansi, format nominal rupiah, dan konversi angka Romawi dua arah (`day-49/angka.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1274,3 +1275,23 @@ python3 warna.py kontras "#ffffff" "#1e90ff"
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-48/README.md`.
+
+## Day 49 — Angka Terbilang & Romawi
+
+Proyek harian ke-49: pengubah angka di terminal. Ubah angka menjadi
+kata (terbilang) Bahasa Indonesia seperti di kwitansi, format nominal
+rupiah lengkap dengan terbilangnya, dan konversi angka Romawi dua
+arah (1–3999).
+
+```bash
+cd day-49
+python3 angka.py
+python3 angka.py terbilang 1500000
+python3 angka.py terbilang 12,75
+python3 angka.py rupiah 1500000
+python3 angka.py romawi 2026
+python3 angka.py dari-romawi MMXXVI
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-49/README.md`.
