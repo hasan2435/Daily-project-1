@@ -94,6 +94,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 48 — Konverter Warna HEX/RGB/HSL/HSV: ubah format warna, campur dua warna, buat gradasi dan palet harmoni, serta hitung rasio kontras WCAG (`day-48/warna.py`).
 - Day 49 — Angka Terbilang & Romawi: ubah angka jadi kata Bahasa Indonesia untuk kwitansi, format nominal rupiah, dan konversi angka Romawi dua arah (`day-49/angka.py`).
 
+- Day 50 — Pencatat Stok Barang: catat stok barang toko, barang masuk/keluar, peringatan stok rendah, laporan nilai persediaan, dan ekspor CSV (`day-50/stok.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1295,3 +1297,26 @@ python3 angka.py dari-romawi MMXXVI
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-49/README.md`.
+
+## Day 50 — Pencatat Stok Barang
+
+Proyek harian ke-50: pencatat stok/inventaris sederhana untuk toko
+kecil di terminal. Tambah barang beserta harga beli, harga jual, dan
+stok minimum, catat barang masuk dan keluar, dapatkan peringatan stok
+rendah, lihat laporan nilai persediaan dan potensi laba kotor, serta
+ekspor daftar barang ke CSV. Data tersimpan di `stok.json`.
+
+```bash
+cd day-50
+python3 stok.py
+python3 stok.py tambah "Kopi Sachet" --stok 100 --beli 1200 --jual 2000 --minimum 20
+python3 stok.py masuk "Kopi Sachet" 50
+python3 stok.py keluar "Kopi Sachet" 3
+python3 stok.py daftar
+python3 stok.py rendah
+python3 stok.py laporan
+python3 stok.py ekspor stok.csv
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-50/README.md`.
