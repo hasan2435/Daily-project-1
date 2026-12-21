@@ -1320,3 +1320,23 @@ python3 stok.py ekspor stok.csv
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-50/README.md`.
+
+## Day 51 — Pembagi Kelompok & Pengacak Nama
+
+Proyek harian ke-51: alat pengacak nama di terminal. Bagi peserta
+menjadi beberapa kelompok yang seimbang, pilih pemenang undian, atau
+buat urutan presentasi, dari nama yang diketik langsung atau dibaca
+dari berkas teks. Opsi `--seed` membuat hasil acak bisa diulang
+persis, dan `--simpan` menulis hasil ke berkas teks.
+
+```bash
+cd day-51
+python3 acak.py
+python3 acak.py kelompok Andi Budi Citra Dedi Eka Fani --jumlah 2
+python3 acak.py kelompok --file nama.txt --jumlah 4 --seed 42
+python3 acak.py undian Andi Budi Citra Dedi Eka --pemenang 2
+python3 acak.py urutan Andi Budi Citra Dedi Eka
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-51/README.md`.
