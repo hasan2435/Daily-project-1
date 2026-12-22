@@ -1340,3 +1340,25 @@ python3 acak.py urutan Andi Budi Citra Dedi Eka
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-51/README.md`.
+
+## Day 52 — Kalkulator Seduh Kopi
+
+Proyek harian ke-52: kalkulator seduh kopi di terminal. Hitung
+rasio kopi : air dari berat kopi atau volume air, lihat resep
+V60, french press, AeroPress, tubruk, espresso, dan es kopi susu
+gula aren yang diskalakan otomatis per porsi, perkirakan
+kandungan kafein, dan jalankan timer langkah seduhnya.
+
+```bash
+cd day-52
+python3 kopi.py
+python3 kopi.py rasio --kopi 20 --rasio 15
+python3 kopi.py rasio --air 300 --rasio 15
+python3 kopi.py metode v60 --kopi 20
+python3 kopi.py metode es-kopi-susu --porsi 3
+python3 kopi.py kafein --kopi 20
+python3 kopi.py timer v60
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-52/README.md`.
