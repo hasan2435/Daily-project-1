@@ -96,6 +96,10 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 
 - Day 50 — Pencatat Stok Barang: catat stok barang toko, barang masuk/keluar, peringatan stok rendah, laporan nilai persediaan, dan ekspor CSV (`day-50/stok.py`).
 
+- Day 51 — Pembagi Kelompok & Pengacak Nama: bagi peserta jadi kelompok seimbang, undian pemenang, dan urutan presentasi (`day-51/acak.py`).
+- Day 52 — Kalkulator Seduh Kopi: rasio kopi : air, resep per metode seduh, perkiraan kafein, dan timer langkah seduh (`day-52/kopi.py`).
+- Day 53 — Kalkulator Lari: pace, waktu, jarak, split per km, prediksi waktu lomba, dan perkiraan kalori (`day-53/lari.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1362,3 +1366,25 @@ python3 kopi.py timer v60
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-52/README.md`.
+
+## Day 53 — Kalkulator Lari
+
+Proyek harian ke-53: kalkulator lari di terminal. Hitung pace dari
+jarak dan waktu, perkirakan waktu tempuh atau jarak dari pace, buat
+tabel split per kilometer, prediksi waktu lomba 5K, 10K, half
+marathon, dan marathon dengan rumus Riegel, dan perkirakan kalori
+yang terbakar.
+
+```bash
+cd day-53
+python3 lari.py
+python3 lari.py pace --jarak 10 --waktu 55:00
+python3 lari.py waktu --jarak 21.1 --pace 5:30
+python3 lari.py split --jarak 10 --pace 5:30
+python3 lari.py prediksi --jarak 10 --waktu 55:00
+python3 lari.py kalori --berat 65 --jarak 10
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Format
+waktu `MM:SS` atau `JJ:MM:SS`. Detail lengkap ada di
+`day-53/README.md`.
