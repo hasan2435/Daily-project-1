@@ -99,6 +99,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 51 — Pembagi Kelompok & Pengacak Nama: bagi peserta jadi kelompok seimbang, undian pemenang, dan urutan presentasi (`day-51/acak.py`).
 - Day 52 — Kalkulator Seduh Kopi: rasio kopi : air, resep per metode seduh, perkiraan kafein, dan timer langkah seduh (`day-52/kopi.py`).
 - Day 53 — Kalkulator Lari: pace, waktu, jarak, split per km, prediksi waktu lomba, dan perkiraan kalori (`day-53/lari.py`).
+- Day 54 — Kalkulator Kebutuhan Keramik Lantai: hitung keping dan dus keramik dari ukuran ruangan, cadangan potongan, perkiraan semen/pasir/nat, dan total biaya (`day-54/keramik.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1388,3 +1389,24 @@ python3 lari.py kalori --berat 65 --jarak 10
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Format
 waktu `MM:SS` atau `JJ:MM:SS`. Detail lengkap ada di
 `day-53/README.md`.
+
+## Day 54 — Kalkulator Kebutuhan Keramik Lantai
+
+Proyek harian ke-54: kalkulator kebutuhan keramik di terminal.
+Hitung jumlah keping dan dus yang perlu dibeli dari ukuran ruangan
+dan ukuran keramik, sudah termasuk cadangan potongan dan pecah,
+lengkap dengan perkiraan semen, pasir, nat, dan total biaya.
+Bisa juga membandingkan semua ukuran keramik umum untuk ruangan
+yang sama.
+
+```bash
+cd day-54
+python3 keramik.py
+python3 keramik.py hitung --panjang 4 --lebar 3 --keramik 40x40
+python3 keramik.py hitung --panjang 5 --lebar 4 --keramik 60x60 --isi-dus 4 --harga-dus 180000 --upah 50000
+python3 keramik.py banding --panjang 4 --lebar 3
+python3 keramik.py ukuran
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-54/README.md`.
