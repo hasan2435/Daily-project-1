@@ -100,6 +100,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 52 — Kalkulator Seduh Kopi: rasio kopi : air, resep per metode seduh, perkiraan kafein, dan timer langkah seduh (`day-52/kopi.py`).
 - Day 53 — Kalkulator Lari: pace, waktu, jarak, split per km, prediksi waktu lomba, dan perkiraan kalori (`day-53/lari.py`).
 - Day 54 — Kalkulator Kebutuhan Keramik Lantai: hitung keping dan dus keramik dari ukuran ruangan, cadangan potongan, perkiraan semen/pasir/nat, dan total biaya (`day-54/keramik.py`).
+- Day 55 — Kalkulator Takaran Beras & Air Masak Nasi: hitung beras, cup rice cooker, dan air per jenis beras, biaya per porsi, serta stok beras tahan berapa hari (`day-55/nasi.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1410,3 +1411,24 @@ python3 keramik.py ukuran
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-54/README.md`.
+
+## Day 55 — Kalkulator Takaran Beras & Air Masak Nasi
+
+Proyek harian ke-55: kalkulator takaran beras dan air masak nasi
+di terminal. Hitung kebutuhan beras dari jumlah orang atau berat
+beras, takaran cup rice cooker, volume air per jenis beras,
+perkiraan nasi matang, biaya per porsi, dan stok beras tahan
+berapa hari.
+
+```bash
+cd day-55
+python3 nasi.py
+python3 nasi.py hitung --orang 4
+python3 nasi.py hitung --orang 10 --porsi 1.5 --jenis pulen --harga-kg 14000
+python3 nasi.py hitung --beras 500 --jenis merah
+python3 nasi.py stok --stok-kg 25 --orang 4 --kali-sehari 2 --harga-kg 14000
+python3 nasi.py jenis
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-55/README.md`.
