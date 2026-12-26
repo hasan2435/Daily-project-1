@@ -101,6 +101,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 53 — Kalkulator Lari: pace, waktu, jarak, split per km, prediksi waktu lomba, dan perkiraan kalori (`day-53/lari.py`).
 - Day 54 — Kalkulator Kebutuhan Keramik Lantai: hitung keping dan dus keramik dari ukuran ruangan, cadangan potongan, perkiraan semen/pasir/nat, dan total biaya (`day-54/keramik.py`).
 - Day 55 — Kalkulator Takaran Beras & Air Masak Nasi: hitung beras, cup rice cooker, dan air per jenis beras, biaya per porsi, serta stok beras tahan berapa hari (`day-55/nasi.py`).
+- Day 56 — Kalkulator Ukuran Layar & Rasio Aspek: lebar dan tinggi fisik layar dari inci dan rasio aspek, PPI, jarak tonton, dan rekomendasi ukuran layar (`day-56/layar.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1432,3 +1433,25 @@ python3 nasi.py jenis
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-55/README.md`.
+
+## Day 56 — Kalkulator Ukuran Layar & Rasio Aspek
+
+Proyek harian ke-56: kalkulator ukuran layar di terminal. Hitung
+lebar dan tinggi fisik layar dari ukuran diagonal (inci) dan rasio
+aspek, kerapatan piksel (PPI) dari resolusi, jarak tonton yang
+nyaman, rekomendasi ukuran layar dari jarak duduk, dan sederhanakan
+rasio aspek dari resolusi apa pun.
+
+```bash
+cd day-56
+python3 layar.py
+python3 layar.py hitung --inci 55 --rasio 16:9 --resolusi 3840x2160
+python3 layar.py rasio --lebar 1920 --tinggi 1080
+python3 layar.py ppi --inci 6.7 --resolusi 2400x1080
+python3 layar.py jarak --inci 55
+python3 layar.py jarak --jarak 2.5
+python3 layar.py ukuran
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-56/README.md`.
