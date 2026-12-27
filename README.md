@@ -102,6 +102,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 54 — Kalkulator Kebutuhan Keramik Lantai: hitung keping dan dus keramik dari ukuran ruangan, cadangan potongan, perkiraan semen/pasir/nat, dan total biaya (`day-54/keramik.py`).
 - Day 55 — Kalkulator Takaran Beras & Air Masak Nasi: hitung beras, cup rice cooker, dan air per jenis beras, biaya per porsi, serta stok beras tahan berapa hari (`day-55/nasi.py`).
 - Day 56 — Kalkulator Ukuran Layar & Rasio Aspek: lebar dan tinggi fisik layar dari inci dan rasio aspek, PPI, jarak tonton, dan rekomendasi ukuran layar (`day-56/layar.py`).
+- Day 57 — Kalkulator Kebutuhan Panel Surya & Baterai: perkiraan kapasitas panel (Wp) dan baterai (Ah) dari pemakaian harian, total beban peralatan, dan saran inverter (`day-57/panel.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1455,3 +1456,22 @@ python3 layar.py ukuran
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-56/README.md`.
+
+## Day 57 — Kalkulator Kebutuhan Panel Surya & Baterai
+
+Proyek harian ke-57: kalkulator kebutuhan panel surya di terminal.
+Perkirakan kapasitas panel surya (Wp) dan baterai (Ah) dari pemakaian
+listrik harian, hitung total beban dari daftar peralatan, dan lihat
+daya peralatan rumah tangga yang umum.
+
+```bash
+cd day-57
+python3 panel.py
+python3 panel.py hitung --kwh 5
+python3 panel.py hitung --kwh 2 --beban-puncak 800 --jenis-baterai lithium
+python3 panel.py beban --item "Lampu:10:5:6" --item "Kulkas:100:1:24"
+python3 panel.py peralatan
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-57/README.md`.
