@@ -103,6 +103,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 55 — Kalkulator Takaran Beras & Air Masak Nasi: hitung beras, cup rice cooker, dan air per jenis beras, biaya per porsi, serta stok beras tahan berapa hari (`day-55/nasi.py`).
 - Day 56 — Kalkulator Ukuran Layar & Rasio Aspek: lebar dan tinggi fisik layar dari inci dan rasio aspek, PPI, jarak tonton, dan rekomendasi ukuran layar (`day-56/layar.py`).
 - Day 57 — Kalkulator Kebutuhan Panel Surya & Baterai: perkiraan kapasitas panel (Wp) dan baterai (Ah) dari pemakaian harian, total beban peralatan, dan saran inverter (`day-57/panel.py`).
+- Day 58 — Kalkulator Porsi Makanan Acara: kebutuhan bahan nasi kotak, prasmanan, snack box, dan tumpeng mini dari jumlah tamu, daftar belanja per kemasan, dan hitungan anggaran (`day-58/katering.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1475,3 +1476,22 @@ python3 panel.py peralatan
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-57/README.md`.
+
+## Day 58 — Kalkulator Porsi Makanan Acara
+
+Proyek harian ke-58: kalkulator porsi makanan acara di terminal.
+Perkirakan kebutuhan bahan nasi kotak, prasmanan, snack box, dan
+tumpeng mini dari jumlah tamu, lengkap dengan cadangan porsi,
+daftar belanja per kemasan umum, dan hitungan anggaran.
+
+```bash
+cd day-58
+python3 katering.py
+python3 katering.py hitung --tamu 100 --menu nasi-kotak
+python3 katering.py hitung --tamu 250 --menu prasmanan --cadangan 15
+python3 katering.py budget --dana 5000000 --harga-per-porsi 25000
+python3 katering.py menu
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-58/README.md`.
