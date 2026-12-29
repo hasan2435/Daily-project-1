@@ -104,6 +104,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 56 — Kalkulator Ukuran Layar & Rasio Aspek: lebar dan tinggi fisik layar dari inci dan rasio aspek, PPI, jarak tonton, dan rekomendasi ukuran layar (`day-56/layar.py`).
 - Day 57 — Kalkulator Kebutuhan Panel Surya & Baterai: perkiraan kapasitas panel (Wp) dan baterai (Ah) dari pemakaian harian, total beban peralatan, dan saran inverter (`day-57/panel.py`).
 - Day 58 — Kalkulator Porsi Makanan Acara: kebutuhan bahan nasi kotak, prasmanan, snack box, dan tumpeng mini dari jumlah tamu, daftar belanja per kemasan, dan hitungan anggaran (`day-58/katering.py`).
+- Day 59 — Kalkulator Tangki Air & Pompa: kebutuhan air rumah tangga dan saran ukuran tangki, volume tangki silinder/kotak, lama air bertahan, dan waktu pengisian oleh pompa (`day-59/tangki.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1495,3 +1496,24 @@ python3 katering.py menu
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-58/README.md`.
+
+## Day 59 — Kalkulator Tangki Air & Pompa
+
+Proyek harian ke-59: kalkulator tangki air (tandon) dan pompa di
+terminal. Hitung kebutuhan air rumah tangga dan saran ukuran
+tangki, volume tangki silinder/kotak dari ukurannya, berapa lama
+air bertahan, dan waktu pengisian oleh pompa dari debitnya.
+
+```bash
+cd day-59
+python3 tangki.py
+python3 tangki.py hitung --orang 4
+python3 tangki.py hitung --orang 6 --liter-per-orang 150 --hari 2
+python3 tangki.py volume --bentuk silinder --diameter 90 --tinggi 120
+python3 tangki.py tahan --kapasitas 1000 --orang 4
+python3 tangki.py pompa --kapasitas 1000 --debit 25
+python3 tangki.py ukuran
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-59/README.md`.
