@@ -1517,3 +1517,22 @@ python3 tangki.py ukuran
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-59/README.md`.
+
+## Day 60 — Kalkulator Ongkir & Berat Volumetrik
+
+Proyek harian ke-60: kalkulator ongkos kirim paket di terminal.
+Hitung berat volumetrik dari ukuran paket, tentukan berat kena
+biaya, perkirakan ongkir dari tarif per kg, bandingkan beberapa
+layanan sekaligus, dan dapatkan saran ukuran kardus minimal.
+
+```bash
+cd day-60
+python3 ongkir.py
+python3 ongkir.py hitung --berat 1.2 --tarif 9000
+python3 ongkir.py hitung --berat 1.2 --panjang 40 --lebar 30 --tinggi 20 --tarif 9000
+python3 ongkir.py banding --berat 2.3 --panjang 40 --lebar 30 --tinggi 20 --tarif "Reguler:9000,Kilat:15000,Hemat:7000"
+python3 ongkir.py kemas --panjang 30 --lebar 20 --tinggi 10 --bantalan 2 --berat 1.5
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-60/README.md`.
