@@ -105,6 +105,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 57 — Kalkulator Kebutuhan Panel Surya & Baterai: perkiraan kapasitas panel (Wp) dan baterai (Ah) dari pemakaian harian, total beban peralatan, dan saran inverter (`day-57/panel.py`).
 - Day 58 — Kalkulator Porsi Makanan Acara: kebutuhan bahan nasi kotak, prasmanan, snack box, dan tumpeng mini dari jumlah tamu, daftar belanja per kemasan, dan hitungan anggaran (`day-58/katering.py`).
 - Day 59 — Kalkulator Tangki Air & Pompa: kebutuhan air rumah tangga dan saran ukuran tangki, volume tangki silinder/kotak, lama air bertahan, dan waktu pengisian oleh pompa (`day-59/tangki.py`).
+- Day 60 — Kalkulator Ongkir & Berat Volumetrik: berat volumetrik, berat kena biaya, perkiraan ongkir, banding layanan, dan saran kardus minimal (`day-60/ongkir.py`).
+- Day 61 — Kalkulator Benih, Jarak Tanam & Pupuk: jumlah tanaman dari lahan dan jarak tanam, kebutuhan benih + cadangan, pupuk, dan perkiraan panen (`day-61/kebun.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1536,3 +1538,24 @@ python3 ongkir.py kemas --panjang 30 --lebar 20 --tinggi 10 --bantalan 2 --berat
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-60/README.md`.
+
+## Day 61 — Kalkulator Benih, Jarak Tanam & Pupuk
+
+Proyek harian ke-61: kalkulator kebun di terminal. Hitung jumlah
+tanaman dari ukuran lahan dan jarak tanam (atau patokan umum per
+jenis), kebutuhan benih beserta cadangannya, kebutuhan pupuk dari
+dosis per tanaman, dan perkiraan hasil panen beserta harga
+impasnya.
+
+```bash
+cd day-61
+python3 kebun.py
+python3 kebun.py tanaman --panjang 10 --lebar 5 --jarak-baris 60 --jarak-tanam 50
+python3 kebun.py tanaman --panjang 10 --lebar 5 --jenis cabai
+python3 kebun.py pupuk --tanaman 160 --dosis 10 --kali 3 --harga-per-kg 12000 --kemasan 25
+python3 kebun.py panen --tanaman 160 --hasil 0.8 --harga-per-kg 25000 --biaya 500000
+python3 kebun.py jenis
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-61/README.md`.
