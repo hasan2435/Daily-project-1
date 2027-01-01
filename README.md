@@ -108,6 +108,8 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 60 — Kalkulator Ongkir & Berat Volumetrik: berat volumetrik, berat kena biaya, perkiraan ongkir, banding layanan, dan saran kardus minimal (`day-60/ongkir.py`).
 - Day 61 — Kalkulator Benih, Jarak Tanam & Pupuk: jumlah tanaman dari lahan dan jarak tanam, kebutuhan benih + cadangan, pupuk, dan perkiraan panen (`day-61/kebun.py`).
 
+- Day 62 — Kalkulator Kebutuhan Cor Beton: volume cor plat, balok, dan kolom, kebutuhan semen/pasir/kerikil/air per mutu, sak semen, biaya material, dan banding ready mix (`day-62/beton.py`).
+
 ## Day 1 — Pomodoro Timer
 
 Proyek harian ke-1: timer Pomodoro di terminal.
@@ -1559,3 +1561,25 @@ python3 kebun.py jenis
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-61/README.md`.
+
+
+## Day 62 — Kalkulator Kebutuhan Cor Beton
+
+Proyek harian ke-62: kalkulator cor beton di terminal. Hitung
+volume cor plat lantai, balok, dan kolom (atau volume langsung),
+kebutuhan semen, pasir, kerikil, dan air menurut mutu beton,
+jumlah sak semen yang perlu dibeli, perkiraan biaya material,
+dan perbandingan dengan beton ready mix.
+
+```bash
+cd day-62
+python3 beton.py
+python3 beton.py hitung --panjang 6 --lebar 4 --tebal-cm 12
+python3 beton.py hitung --volume 2.5 --mutu K-250
+python3 beton.py balok --panjang 6 --lebar-cm 20 --tinggi-cm 40 --jumlah 4
+python3 beton.py kolom --tinggi 3.5 --lebar-cm 30 --jumlah 8
+python3 beton.py mutu
+```
+
+Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
+lengkap ada di `day-62/README.md`.
