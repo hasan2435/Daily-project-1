@@ -109,6 +109,7 @@ Semua proyek memakai Python standar saja, tanpa library tambahan, dan bisa dijal
 - Day 61 — Kalkulator Benih, Jarak Tanam & Pupuk: jumlah tanaman dari lahan dan jarak tanam, kebutuhan benih + cadangan, pupuk, dan perkiraan panen (`day-61/kebun.py`).
 
 - Day 62 — Kalkulator Kebutuhan Cor Beton: volume cor plat, balok, dan kolom, kebutuhan semen/pasir/kerikil/air per mutu, sak semen, biaya material, dan banding ready mix (`day-62/beton.py`).
+- Day 63 — Pembuat Jadwal Piket & Rotasi Tugas: jadwal piket adil bergiliran, lewati akhir pekan, bagi tugas harian, dan simpan ke txt/csv (`day-63/piket.py`).
 
 ## Day 1 — Pomodoro Timer
 
@@ -1583,3 +1584,22 @@ python3 beton.py mutu
 
 Jalankan tanpa argumen untuk mode interaktif (menu angka). Detail
 lengkap ada di `day-62/README.md`.
+
+
+## Day 63 — Pembuat Jadwal Piket & Rotasi Tugas
+
+Proyek harian ke-63: pembuat jadwal piket di terminal. Buat jadwal
+piket yang adil untuk kelas, kantor, kos, atau tim kecil: petugas
+bergiliran merata, akhir pekan bisa dilewati, tugas harian dibagi
+bergiliran, dan jadwal bisa disimpan ke berkas txt atau csv.
+
+```bash
+cd day-63
+python3 piket.py
+python3 piket.py buat Andi Budi Citra Dedi Eka --hari 10
+python3 piket.py buat Andi Budi Citra Dedi --mulai 2027-01-04 --sampai 2027-01-29 --per-hari 2 --lewati-akhir-pekan
+python3 piket.py buat --file nama.txt --hari 14 --tugas "Sapu,Pel,Buang sampah" --simpan jadwal.csv
+```
+
+Jalankan tanpa argumen untuk mode interaktif. Detail lengkap ada di
+`day-63/README.md`.
